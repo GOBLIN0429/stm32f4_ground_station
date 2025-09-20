@@ -1,0 +1,52 @@
+<html>
+<body>
+<pre>
+<h1>礦ision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: μVision V5.14.1
+Copyright (C) 2015 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: Cortex-M4, hsx, LIC=9WSKC-75GS0-745S0-BS33H-8QH65-T30T8
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Standard  Version: 5.39.0.0
+Toolchain Path:  D:\Keil_v5\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 7 (build 960)
+Assembler:       Armasm.exe V5.06 update 7 (build 960)
+Linker/Locator:  ArmLink.exe V5.06 update 7 (build 960)
+Library Manager: ArmAr.exe V5.06 update 7 (build 960)
+Hex Converter:   FromElf.exe V5.06 update 7 (build 960)
+CPU DLL:         SARMCM3.DLL V5.39.0.0
+Dialog DLL:      DCM.DLL V1.17.5.0
+Target DLL:      CMSIS_AGDI.dll V1.33.16.0
+Dialog DLL:      TCM.DLL V1.56.4.0
+ 
+<h2>Project:</h2>
+E:\2025电赛\小车最新\Car_stm32f407\Car_stm32f407\Project\STM32F407.uvprojx
+Project File Date:  07/20/2025
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'D:\Keil_v5\ARM\ARMCC\Bin'
+Build target 'STM32F407'
+compiling Map.c...
+..\User\Map.c(58): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+        u16 c_x = OFF_SET + AREA_SIDE_LENGTH/2 + (int)round((c_x_real*44)/0.8);
+..\User\Map.c(59): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+        u16 c_y = OFF_SET + AREA_SIDE_LENGTH/2 + (int)round((c_y_real*44)/0.8);
+..\User\Map.c(85): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+        if (distance <0.06)
+..\User\Map.c(159): warning:  #940-D: missing return statement at end of non-void function "check_drone_state" 
+  }
+..\User\Map.c(20): warning:  #177-D: variable "g_usart2_my_send_pack"  was declared but never referenced
+  static u8 g_usart2_my_send_pack[100]; // 发送数据包:含包头/内/尾
+..\User\Map.c: 5 warnings, 0 errors
+linking...
+Program Size: Code=28938 RO-data=133394 RW-data=228 ZI-data=17460  
+".\Output\STM32F407.axf" - 0 Error(s), 5 Warning(s).
+
+<h2>Collection of Component include folders:</h2>
+  E:\2025电赛\小车最新\Car_stm32f407\Car_stm32f407\Project\RTE
+
+<h2>Collection of Component Files used:</h2>
+</pre>
+</body>
+</html>

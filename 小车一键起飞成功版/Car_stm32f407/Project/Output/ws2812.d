@@ -1,0 +1,37 @@
+.\output\ws2812.o: C:\Keil\【STM32F407VET6 网盘 v5】\4、标准例程--库函数版本\4、标准例程--库函数版本\可编程RGB灯模块\5.STM32驱动资料\STM32F103C8T6&GD32\STM32F103C8T6\2.所有RGB灯全部点亮\BSP\WS2812.c
+.\output\ws2812.o: C:\Keil\【STM32F407VET6 网盘 v5】\4、标准例程--库函数版本\4、标准例程--库函数版本\可编程RGB灯模块\5.STM32驱动资料\STM32F103C8T6&GD32\STM32F103C8T6\2.所有RGB灯全部点亮\BSP\WS2812.h
+.\output\ws2812.o: ..\Core\stm32F4xx.h
+.\output\ws2812.o: ..\Core\core_cm4.h
+.\output\ws2812.o: C:\Keil\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\output\ws2812.o: ..\Core\core_cmInstr.h
+.\output\ws2812.o: ..\Core\core_cmFunc.h
+.\output\ws2812.o: ..\Core\core_cmSimd.h
+.\output\ws2812.o: ..\Core\system_stm32f4xx.h
+.\output\ws2812.o: ..\User\stm32f4xx_conf.h
+.\output\ws2812.o: ..\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_adc.h
+.\output\ws2812.o: ..\Core\stm32f4xx.h
+.\output\ws2812.o: ..\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_crc.h
+.\output\ws2812.o: ..\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_dbgmcu.h
+.\output\ws2812.o: ..\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_dma.h
+.\output\ws2812.o: ..\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_exti.h
+.\output\ws2812.o: ..\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_flash.h
+.\output\ws2812.o: ..\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_gpio.h
+.\output\ws2812.o: ..\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_i2c.h
+.\output\ws2812.o: ..\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_iwdg.h
+.\output\ws2812.o: ..\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_pwr.h
+.\output\ws2812.o: ..\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_rcc.h
+.\output\ws2812.o: ..\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_rtc.h
+.\output\ws2812.o: ..\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_sdio.h
+.\output\ws2812.o: ..\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_spi.h
+.\output\ws2812.o: ..\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_syscfg.h
+.\output\ws2812.o: ..\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_tim.h
+.\output\ws2812.o: ..\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_usart.h
+.\output\ws2812.o: ..\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_wwdg.h
+.\output\ws2812.o: ..\STM32F4xx_StdPeriph_Driver\inc\misc.h
+.\output\ws2812.o: ..\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_cryp.h
+.\output\ws2812.o: ..\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_hash.h
+.\output\ws2812.o: ..\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_rng.h
+.\output\ws2812.o: ..\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_can.h
+.\output\ws2812.o: ..\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_dac.h
+.\output\ws2812.o: ..\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_dcmi.h
+.\output\ws2812.o: ..\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_fsmc.h
